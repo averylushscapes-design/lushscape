@@ -199,13 +199,13 @@
     --green-bright: #4caf50;
     --green-light: #a8d5ab;
     --earth: #8b5e3c;
-    --sand: #f5efe6;
-    --cream: #fdfaf5;
+    --sand: #1e1e1e;
+    --cream: #252525;
     --dark: #0f1f12;
     --white: #ffffff;
     --accent: #e8c547;
-    --text: #2a2a2a;
-    --muted: #6b7280;
+    --text: #e0e0e0;
+    --muted: #9ca3af;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -220,7 +220,7 @@
   body {
     font-family: 'DM Sans', sans-serif;
     color: var(--text);
-    background: var(--cream);
+    background: #1a1a1a;
     overflow-x: hidden;
   }
 
@@ -414,7 +414,7 @@
   .section-title {
     font-family: 'Playfair Display', serif;
     font-size: clamp(2rem, 3.5vw, 2.8rem);
-    color: var(--green-deep); line-height: 1.2; margin-bottom: 1rem;
+    color: #e8f5e9; line-height: 1.2; margin-bottom: 1rem;
   }
   .section-sub {
     color: var(--muted); font-size: 1.05rem; line-height: 1.7;
@@ -425,14 +425,14 @@
   .section-header.centered .section-sub { margin: 0 auto; }
 
   /* SERVICES */
-  .services { background: var(--white); }
+  .services { background: #1e1e1e; }
   .services-grid {
     display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;
   }
   .service-card {
-    background: var(--cream); border-radius: 16px;
+    background: #2a2a2a; border-radius: 16px;
     padding: 2rem; transition: all 0.3s;
-    border: 1px solid rgba(0,0,0,0.06);
+    border: 1px solid rgba(255,255,255,0.06);
     position: relative; overflow: hidden;
   }
   .service-card::before {
@@ -485,21 +485,21 @@
   .why-card p { color: rgba(255,255,255,0.65); font-size: 0.9rem; line-height: 1.6; }
 
   /* REVIEWS */
-  .reviews { background: var(--sand); }
+  .reviews { background: #181818; }
   .reviews-grid {
     display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;
   }
   .review-card {
-    background: var(--white); border-radius: 16px; padding: 2rem;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    background: #2a2a2a; border-radius: 16px; padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
     transition: transform 0.3s, box-shadow 0.3s;
     position: relative;
   }
   .review-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.1); }
   .review-card::before {
     content: '"'; font-family: 'Playfair Display', serif;
-    font-size: 5rem; color: var(--green-light); position: absolute;
-    top: -0.5rem; right: 1.5rem; line-height: 1; opacity: 0.5;
+    font-size: 5rem; color: var(--green-mid); position: absolute;
+    top: -0.5rem; right: 1.5rem; line-height: 1; opacity: 0.4;
   }
   .stars { color: #f59e0b; font-size: 1rem; margin-bottom: 1rem; }
   .review-text {
@@ -520,7 +520,7 @@
   .reviewer-loc { font-size: 0.8rem; color: var(--muted); }
 
   /* QUOTATION FORM */
-  .quotation { background: var(--white); }
+  .quotation { background: #1e1e1e; }
   .quote-layout {
     display: grid; grid-template-columns: 1fr 1.4fr; gap: 5rem; align-items: start;
   }
@@ -534,7 +534,7 @@
     margin-bottom: 1rem; color: var(--text);
   }
   .contact-icon {
-    width: 40px; height: 40px; background: rgba(45,106,53,0.1);
+    width: 40px; height: 40px; background: rgba(45,106,53,0.2);
     border-radius: 10px; display: flex; align-items: center; justify-content: center;
     font-size: 1.1rem; flex-shrink: 0;
   }
@@ -542,8 +542,8 @@
   .contact-detail strong { display: block; font-size: 0.95rem; color: var(--green-deep); }
 
   .quote-form {
-    background: var(--cream); border-radius: 20px; padding: 2.5rem;
-    border: 1px solid rgba(0,0,0,0.06);
+    background: #2a2a2a; border-radius: 20px; padding: 2.5rem;
+    border: 1px solid rgba(255,255,255,0.06);
   }
   .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
   .form-group { margin-bottom: 1.2rem; }
@@ -555,9 +555,9 @@
   .form-group select,
   .form-group textarea {
     width: 100%; padding: 0.8rem 1rem;
-    border: 1.5px solid rgba(0,0,0,0.1); border-radius: 10px;
+    border: 1.5px solid rgba(255,255,255,0.12); border-radius: 10px;
     font-family: 'DM Sans', sans-serif; font-size: 0.9rem;
-    background: var(--white); color: var(--text);
+    background: #1a1a1a; color: #e0e0e0;
     transition: border-color 0.3s, box-shadow 0.3s; outline: none;
   }
   .form-group input:focus,
@@ -577,11 +577,11 @@
   .submit-btn:hover { background: var(--green-mid); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(26,58,31,0.3); }
 
   /* CONTRACT FORM */
-  .contract { background: var(--sand); }
+  .contract { background: #181818; }
   .contract-card {
-    background: var(--white); border-radius: 20px; padding: 3rem;
+    background: #2a2a2a; border-radius: 20px; padding: 3rem;
     max-width: 800px; margin: 0 auto;
-    box-shadow: 0 10px 50px rgba(0,0,0,0.08);
+    box-shadow: 0 10px 50px rgba(0,0,0,0.4);
   }
   .contract-card h3 {
     font-family: 'Playfair Display', serif;
@@ -590,7 +590,7 @@
   .contract-card > p { color: var(--muted); margin-bottom: 2rem; font-size: 0.9rem; }
 
   /* FAQ */
-  .faq { background: var(--white); }
+  .faq { background: #1e1e1e; }
   .faq-layout { display: grid; grid-template-columns: 1fr 1.5fr; gap: 5rem; align-items: start; }
   .faq-list { display: flex; flex-direction: column; gap: 1rem; }
   .faq-item {
@@ -600,14 +600,14 @@
     padding: 1.2rem 1.5rem;
     display: flex; align-items: center; justify-content: space-between;
     cursor: pointer; font-weight: 600; font-size: 0.95rem;
-    color: var(--green-deep); background: var(--cream); transition: background 0.3s;
+    color: #e8f5e9; background: #2a2a2a; transition: background 0.3s;
     gap: 1rem;
   }
   .faq-q:hover { background: rgba(76,175,80,0.06); }
   .faq-icon { font-size: 1.2rem; transition: transform 0.3s; flex-shrink: 0; }
   .faq-a {
     max-height: 0; overflow: hidden; transition: max-height 0.4s ease;
-    background: var(--white);
+    background: #222222;
   }
   .faq-a-inner { padding: 1.2rem 1.5rem; color: var(--muted); font-size: 0.9rem; line-height: 1.7; }
   .faq-item.open .faq-a { max-height: 300px; }
@@ -637,7 +637,7 @@
 
   /* FOOTER */
   footer {
-    background: var(--dark); padding: 2rem 4rem;
+    background: #0f0f0f; padding: 2rem 4rem;
     display: flex; align-items: center; justify-content: space-between;
     border-top: 1px solid rgba(255,255,255,0.05);
   }
@@ -662,25 +662,87 @@
   .toast.show { transform: translateY(0); opacity: 1; }
 
   @media (max-width: 900px) {
-    nav { padding: 1rem 1.5rem; }
+    /* NAV */
+    nav { padding: 0.75rem 1.2rem; }
     .nav-links { display: none; }
-    section { padding: 4rem 1.5rem; }
-    .hero { padding: 7rem 1.5rem 12rem; }
+    .nav-phone { display: none; }
+    .nav-right { gap: 0.5rem; }
+    .nav-cta { padding: 0.5rem 1rem; font-size: 0.82rem; }
+    .nav-logo-img { width: 40px; height: 40px; }
+    .nav-logo-text { font-size: 0.9rem; }
+    .nav-logo-text strong { font-size: 0.6rem; }
+
+    /* HERO */
+    section { padding: 3rem 1.2rem; }
+    .hero { padding: 6rem 1.2rem 11rem; }
     .hero-visual { display: none; }
-    .hero-stats { left: 1.5rem; right: 1.5rem; gap: 1.5rem; flex-wrap: wrap; bottom: 2rem; }
-    .services-grid { grid-template-columns: 1fr; }
-    .why-grid { grid-template-columns: 1fr; }
-    .reviews-grid { grid-template-columns: 1fr; }
+    .hero-content { max-width: 100%; }
+    .hero h1 { font-size: 2.2rem; }
+    .hero p { font-size: 1rem; }
+    .hero-badge-row { flex-wrap: wrap; gap: 0.5rem; }
+    .hero-badge { font-size: 0.75rem; padding: 0.35rem 0.8rem; }
+    .fb-link-badge { font-size: 0.75rem; padding: 0.35rem 0.8rem; }
+    .hero-btns { flex-direction: column; gap: 0.75rem; }
+    .btn-primary, .btn-secondary { width: 100%; justify-content: center; padding: 0.85rem 1.5rem; font-size: 0.95rem; }
+    .hero-stats { left: 1.2rem; right: 1.2rem; gap: 1rem; flex-wrap: wrap; bottom: 1.5rem; padding: 1.5rem 0; }
+    .stat-num { font-size: 1.6rem; }
+    .stat-label { font-size: 0.75rem; }
+
+    /* SECTIONS */
+    .section-title { font-size: 1.7rem; }
+    .section-sub { font-size: 0.92rem; }
+
+    /* SERVICES */
+    .services-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .service-card { padding: 1.5rem; }
+
+    /* WHY US */
+    .why-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .why-card { padding: 1.2rem; }
+    .why-num { font-size: 2rem; min-width: 44px; }
+
+    /* REVIEWS */
+    .reviews-grid { grid-template-columns: 1fr; gap: 1rem; }
+
+    /* GALLERY */
+    .gallery-grid { columns: 2; gap: 0.8rem; }
+    .gallery-filters { gap: 0.4rem; }
+    .filter-btn { padding: 0.4rem 0.8rem; font-size: 0.78rem; }
+    .lightbox-prev { left: -2rem; }
+    .lightbox-next { right: -2rem; }
+
+    /* FORMS */
     .quote-layout { grid-template-columns: 1fr; gap: 2rem; }
     .form-row { grid-template-columns: 1fr; }
-    .faq-layout { grid-template-columns: 1fr; gap: 2rem; }
-    .cta { padding: 4rem 1.5rem; }
-    footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.5rem; }
+    .quote-form { padding: 1.5rem; }
     .contract-card { padding: 1.5rem; }
+
+    /* FAQ */
+    .faq-layout { grid-template-columns: 1fr; gap: 2rem; }
+    .faq-q { font-size: 0.88rem; padding: 1rem 1.2rem; }
+
+    /* CTA */
+    .cta { padding: 4rem 1.2rem; }
+    .cta-btns { flex-direction: column; align-items: center; }
+    .cta-btns .btn-primary, .cta-btns .btn-secondary { width: 100%; max-width: 320px; justify-content: center; }
+
+    /* FOOTER */
+    footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.2rem; }
+  }
+
+  @media (max-width: 480px) {
+    .hero { padding: 5.5rem 1rem 13rem; }
+    .hero h1 { font-size: 1.9rem; }
+    .gallery-grid { columns: 1; }
+    .hero-stats { gap: 0.8rem; }
+    .stat-item { min-width: 45%; }
+    .lightbox-prev { left: -1.5rem; }
+    .lightbox-next { right: -1.5rem; }
+    nav { padding: 0.6rem 1rem; }
   }
 
   /* GALLERY */
-  .gallery { background: var(--white); }
+  .gallery { background: #181818; }
   .gallery-filters {
     display: flex; gap: 0.6rem; flex-wrap: wrap;
     justify-content: center; margin-bottom: 2.5rem;
@@ -688,7 +750,7 @@
   .filter-btn {
     padding: 0.5rem 1.2rem; border-radius: 50px;
     border: 1.5px solid rgba(0,0,0,0.1);
-    background: var(--cream); color: var(--muted);
+    background: #2a2a2a; color: #9ca3af;
     font-family: 'DM Sans', sans-serif; font-size: 0.85rem;
     font-weight: 500; cursor: pointer; transition: all 0.25s;
   }
@@ -771,13 +833,43 @@
     border-radius: 50px; margin-left: 0.5rem; vertical-align: middle;
   }
   @media (max-width: 900px) {
-    .gallery-grid { columns: 2; }
     .lightbox-prev { left: -2.5rem; }
     .lightbox-next { right: -2.5rem; }
+  }  .hamburger {
+    display: none; flex-direction: column; gap: 5px;
+    background: none; border: none; cursor: pointer; padding: 4px;
   }
-  @media (max-width: 560px) {
-    .gallery-grid { columns: 1; }
-  }  #fbModal.open { display: flex !important; }
+  .hamburger span {
+    display: block; width: 24px; height: 2px;
+    background: white; border-radius: 2px; transition: all 0.3s;
+  }
+  .mobile-menu {
+    display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(15,31,18,0.98); z-index: 999;
+    flex-direction: column; align-items: center; justify-content: center;
+    gap: 2rem;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    color: white; text-decoration: none; font-size: 1.4rem;
+    font-family: 'Playfair Display', serif; font-weight: 700;
+    transition: color 0.3s;
+  }
+  .mobile-menu a:hover { color: var(--green-bright); }
+  .mobile-menu-close {
+    position: absolute; top: 1.5rem; right: 1.5rem;
+    background: none; border: none; color: white;
+    font-size: 2rem; cursor: pointer;
+  }
+  .mobile-phone {
+    color: var(--green-bright) !important;
+    font-size: 1rem !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-weight: 600 !important;
+  }
+  @media (max-width: 900px) {
+    .hamburger { display: flex; }
+  }
 </style>
 </head>
 <body>
@@ -796,8 +888,23 @@
   <div class="nav-right">
     <a href="tel:09753586809" class="nav-phone">📞 0975 358 6809</a>
     <a href="#quotation" class="nav-cta">Get Free Quote</a>
+    <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" onclick="toggleMobileMenu()">✕</button>
+  <a href="#services" onclick="toggleMobileMenu()">Services</a>
+  <a href="#why-us" onclick="toggleMobileMenu()">Why Us</a>
+  <a href="#gallery" onclick="toggleMobileMenu()">Portfolio</a>
+  <a href="#reviews" onclick="toggleMobileMenu()">Reviews</a>
+  <a href="#faq" onclick="toggleMobileMenu()">FAQ</a>
+  <a href="#quotation" onclick="toggleMobileMenu()">Get Free Quote</a>
+  <a href="tel:09753586809" class="mobile-phone">📞 0975 358 6809</a>
+</div>
 
 <!-- HERO -->
 <section class="hero" id="home">
@@ -810,7 +917,7 @@
       </a>
     </div>
     <h1>Transform Your Space Into a <em>Living Masterpiece</em></h1>
-    <p>Professional landscaping and garden design services in Laoag City. Avery's Lushscape crafts outdoor spaces that breathe life into your property — beautifully designed, expertly maintained.</p>
+    <p>Professional landscaping and garden design services in Ilocos. Avery's Lushscape crafts outdoor spaces that breathe life into your property — beautifully designed, expertly maintained.</p>
     <div class="hero-btns">
       <a href="#quotation" class="btn-primary">Get Free Quotation →</a>
       <a href="#services" class="btn-secondary">View Our Services</a>
@@ -1020,7 +1127,7 @@
       <div class="gallery-overlay">
         <div class="gallery-overlay-text">
           <h4>SM City Laoag Grounds</h4>
-          <span>Commercial · Laoag City</span>
+          <span>Sample Design · Commercial Landscaping</span>
         </div>
       </div>
     </div>
@@ -1029,7 +1136,7 @@
       <div class="gallery-overlay">
         <div class="gallery-overlay-text">
           <h4>Illuminated Stone Pathway</h4>
-          <span>Hardscaping · Ilocos Norte</span>
+          <span>Sample Design · Hardscaping</span>
         </div>
       </div>
     </div>
@@ -1038,7 +1145,7 @@
       <div class="gallery-overlay">
         <div class="gallery-overlay-text">
           <h4>Living Green Wall</h4>
-          <span>Vertical Garden · Laoag City</span>
+          <span>Sample Design · Vertical Gardens</span>
         </div>
       </div>
     </div>
@@ -1047,7 +1154,7 @@
       <div class="gallery-overlay">
         <div class="gallery-overlay-text">
           <h4>Tropical Night Garden</h4>
-          <span>Garden Design · Laoag City</span>
+          <span>Sample Design · Garden Design</span>
         </div>
       </div>
     </div>
@@ -1056,7 +1163,7 @@
       <div class="gallery-overlay">
         <div class="gallery-overlay-text">
           <h4>Precision Lawn Care</h4>
-          <span>Lawn Care · Ilocos Norte</span>
+          <span>Sample Design · Lawn Care</span>
         </div>
       </div>
     </div>
@@ -1065,7 +1172,7 @@
       <div class="gallery-overlay">
         <div class="gallery-overlay-text">
           <h4>Black Stone Garden Path</h4>
-          <span>Hardscaping · Sarrat</span>
+          <span>Sample Design · Hardscaping</span>
         </div>
       </div>
     </div>
@@ -1074,7 +1181,7 @@
       <div class="gallery-overlay">
         <div class="gallery-overlay-text">
           <h4>Tropical Garden & Pathway</h4>
-          <span>Garden Design · Batac City</span>
+          <span>Sample Design · Garden Design</span>
         </div>
       </div>
     </div>
@@ -1083,7 +1190,7 @@
       <div class="gallery-overlay">
         <div class="gallery-overlay-text">
           <h4>Modern Entry Garden</h4>
-          <span>Garden Design · Laoag City</span>
+          <span>Sample Design · Garden Design</span>
         </div>
       </div>
     </div>
@@ -1092,7 +1199,7 @@
       <div class="gallery-overlay">
         <div class="gallery-overlay-text">
           <h4>Night Lit Garden Design</h4>
-          <span>Garden Design · Ilocos Norte</span>
+          <span>Sample Design · Garden Design</span>
         </div>
       </div>
     </div>
@@ -1529,6 +1636,12 @@
 
     btn.textContent = '✍️ Submit Service Contract';
     btn.disabled = false;
+  }
+
+  function toggleMobileMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+    document.body.style.overflow =
+      document.getElementById('mobileMenu').classList.contains('open') ? 'hidden' : '';
   }
 
   // ── SMOOTH SCROLL FOR ALL INTERNAL LINKS ─────────────────
